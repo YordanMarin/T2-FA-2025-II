@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\SEMANA 9 - NRC 10712\\T2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EAF321C-E37C-487E-8BB0-9D30B5489C32}|SEM10\\SEM10.csproj|c:\\users\\upn\\desktop\\semana 9 - nrc 10712\\t2\\sem10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EAF321C-E37C-487E-8BB0-9D30B5489C32}|SEM10\\SEM10.csproj|solutionrelative:sem10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26F2B74E-EB1F-40DD-B0B1-F951FB099B19}|Biblioteca1\\Biblioteca1.csproj|c:\\users\\upn\\desktop\\semana 9 - nrc 10712\\t2\\biblioteca1\\claseventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26F2B74E-EB1F-40DD-B0B1-F951FB099B19}|Biblioteca1\\Biblioteca1.csproj|solutionrelative:biblioteca1\\claseventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClaseVenta.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\SEMANA 9 - NRC 10712\\T2\\Biblioteca1\\ClaseVenta.cs",
+              "RelativeDocumentMoniker": "Biblioteca1\\ClaseVenta.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\SEMANA 9 - NRC 10712\\T2\\Biblioteca1\\ClaseVenta.cs",
+              "RelativeToolTip": "Biblioteca1\\ClaseVenta.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:50:21.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\SEMANA 9 - NRC 10712\\T2\\SEM10\\Program.cs",
+              "RelativeDocumentMoniker": "SEM10\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\SEMANA 9 - NRC 10712\\T2\\SEM10\\Program.cs",
+              "RelativeToolTip": "SEM10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:24:54.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

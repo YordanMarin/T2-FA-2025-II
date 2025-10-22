@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\bin\Debug\SEM10.exe.config
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\bin\Debug\SEM10.exe
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\bin\Debug\SEM10.pdb
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.exe
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.pdb
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.exe.config
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\bin\Debug\Biblioteca1.dll
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\bin\Debug\Biblioteca1.pdb
+C:\Users\UPN\Desktop\SEMANA 9 - NRC 10712\T2\SEM10\obj\Debug\SEM10.csproj.Up2Date
